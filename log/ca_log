@@ -1,0 +1,37 @@
+------------ Options -------------
+config: config/CA.conf
+cuda: 0
+seed: 1
+batch_size: 8
+max_epoch: 50
+learning_rate: 0.002
+weight_decay: 0.0001
+input_len: 12
+output_len: 12
+train_ratio: 0.6
+val_ratio: 0.2
+test_ratio: 0.2
+layers: 5
+tem_patchsize: 12
+tem_patchnum: 1
+factors: 8
+recur_times: 12
+spa_patchsize: 3
+spa_patchnum: 4096
+node_num: 8600
+tod: 96
+dow: 7
+input_dims: 64
+node_dims: 32
+tod_dims: 32
+dow_dims: 32
+traffic_file: ./data/CA/flowca.npz
+meta_file: ./data/CA/ca_meta.csv
+adj_file: ./data/CA/adj.npy
+model_file: ./cpt/ca_model
+log_file: ./log/ca_log
+-------------- End ----------------
+
+------------ Loading Data -------------
+Shape of data: (35040, 8600, 1)
+Shape of locations: (2, 8600)
